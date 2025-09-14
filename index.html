@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ayurveda Hospital - Book Your Appointment</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif; background: #f4fff4; margin: 0;
+        }
+        header {
+            background: #24914a; color: #fff; padding: 20px 0; text-align: center;
+        }
+        nav {
+            background: #137a38; color: #fff; text-align: center; padding: 10px 0;
+        }
+        nav a {
+            color: #fff; margin: 0 15px; text-decoration: none;
+        }
+        .container {
+            max-width: 600px; margin: 40px auto; background: #fff; padding: 30px; box-shadow: 0 3px 8px #e7fbe4;
+        }
+        h1, h2 {
+            color: #24914a;
+        }
+        form div {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block; margin-bottom: 5px;
+        }
+        input, select {
+            width: 100%; padding: 8px; border: 1px solid #c5e1c8; border-radius: 4px;
+        }
+        button {
+            background: #24914a; color: #fff; padding: 12px 24px; border: none;
+            border-radius: 4px; font-size: 16px; cursor: pointer;
+        }
+        button:hover {
+            background: #137a38;
+        }
+        footer {
+            background: #24914a; color: #fff; text-align: center; padding: 18px 0; margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Ayurveda Hospital</h1>
+        <p>Your Path to Natural Healing</p>
+    </header>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Book Appointment</a>
+        <a href="#">Contact</a>
+        <a href="#">About Us</a>
+    </nav>
+    <div class="container">
+        <h2>Book an Appointment</h2>
+        <form>
+            <div>
+                <label for="fname">Full Name</label>
+                <input type="text" id="fname" name="fullname" required>
+            </div>
+            <div>
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div>
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" required>
+            </div>
+            <div>
+                <label for="date">Preferred Date</label>
+                <input type="date" id="date" name="date" required>
+            </div>
+            <div>
+                <label for="time">Preferred Time</label>
+                <select id="time" name="time" required>
+                    <option value="">Select Time</option>
+                    <option>9:00 AM</option>
+                    <option>10:00 AM</option>
+                    <option>11:00 AM</option>
+                    <option>12:00 PM</option>
+                    <option>2:00 PM</option>
+                    <option>3:00 PM</option>
+                    <option>4:00 PM</option>
+                </select>
+            </div>
+            <div>
+                <label for="dept">Department / Concern</label>
+                <input type="text" id="dept" name="department">
+            </div>
+            <button type="submit">Book Appointment</button>
+        </form>
+        <p style="color:#24914a; margin-top:18px;">We value your time. Our team will confirm your appointment by call or email.</p>
+    </div>
+    <footer>
+        &copy; 2025 Ayurveda Hospital. All rights reserved.
+    </footer>
+</body>
+</html>
